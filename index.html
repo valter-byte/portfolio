@@ -65,6 +65,8 @@ p{margin:0}
 .btn span{display:inline-block;transition:transform .2s}
 .btn:hover{border-color:var(--lime);background:rgba(200,255,0,.08);transform:translateY(-2px)}
 .btn:hover span{transform:translateX(5px)}
+button.btn{font-family:inherit;line-height:inherit;cursor:pointer}
+.langbtn{border-color:var(--lime);color:var(--lime)}
 .top{display:flex;justify-content:space-between;gap:12px;padding-top:28px;flex-wrap:wrap}
 .top div{display:flex;gap:8px;flex-wrap:wrap}
 
@@ -203,32 +205,33 @@ footer{padding:0 0 64px;font-size:.78rem;color:rgba(222,228,255,.55)}
 <div class="stars" aria-hidden="true"></div>
 
 <header class="wrap top">
-  <a class="btn" data-link="email" href="#contact">Email</a>
+  <a class="btn" data-link="email" data-i18n="nav_email" href="#contact">Email</a>
   <div>
+    <button class="btn langbtn" id="lang" type="button" aria-label="Cambiar a español">ES</button>
     <a class="btn" data-link="discord" href="#contact">Discord</a>
     <a class="btn" data-link="roblox" href="#contact">Roblox</a>
-    <a class="btn" href="#contact">Contact</a>
+    <a class="btn" data-i18n="nav_contact" href="#contact">Contact</a>
   </div>
 </header>
 
 <main id="home">
 <div class="wrap">
   <section class="hero">
-    <p class="status"><i></i>Open for new projects</p>
-    <h1>More than a server</h1>
-    <p class="say">I build <b class="rot" data-words="servers,bots,events,communities">servers</b> for Roblox Developers</p>
-    <p class="txt">Forget about old Discord servers where you join, send messages, and leave. I offer <strong>integration, engagement</strong>, and <strong>customization</strong> with your game or Roblox group.<br>
+    <p class="status"><i></i><span data-i18n="status">Open for new projects</span></p>
+    <h1 data-i18n="h1">More than a server</h1>
+    <p class="say"><span data-i18n="say1">I build</span> <b class="rot" data-words="servers,bots,events,communities" data-words-es="servers,bots,eventos,comunidades">servers</b> <span data-i18n="say2">for Roblox Developers</span></p>
+    <p class="txt" data-i18n="txt">Forget about old Discord servers where you join, send messages, and leave. I offer <strong>integration, engagement</strong>, and <strong>customization</strong> with your game or Roblox group.<br>
     I propose a place for your community to engage, keep updated to your game, use in-game features or webhooks to keep playing your game, without having to be on Roblox.<br>
     In case you have a developer team, I can create Discord apps to track tasks, automate processes, keep everyone updated, and more. NOTE: Everything uploaded in this portfolio is an example of how something will look. As I said, my service is extremely customizable. Ironvale is not real :P</p>
   </section>
   <hr class="lime">
-  <div class="ticker" aria-hidden="true"><div>Decoration<em>✦</em>Management<em>✦</em>Training<em>✦</em>Creation<em>✦</em>Integration<em>✦</em>Engagement<em>✦</em>Customization<em>✦</em></div></div>
+  <div class="ticker" aria-hidden="true"><div></div></div>
 
   <section class="intro">
     <figure class="shot"><div class="slot sq"><img src="assets/intro.gif" data-fb="https://valter-server.carrd.co/assets/images/image01.gif" alt=""></div></figure>
     <div>
-      <h2>Decoration. Management. Training. Creation. And more.</h2>
-      <p>I do not just join your server, put some emojis, do the permissions check, and leave, leaving you without idea what to do next, how to grow, or how to integrate.<br>
+      <h2 data-i18n="intro_h">Decoration. Management. Training. Creation. And more.</h2>
+      <p data-i18n="intro_p">I do not just join your server, put some emojis, do the permissions check, and leave, leaving you without idea what to do next, how to grow, or how to integrate.<br>
       I offer customization at another level: hand-made bots for your custom needs, custom community approach, custom events, anything you would like, made precisely for you and your community.</p>
     </div>
   </section>
@@ -237,147 +240,147 @@ footer{padding:0 0 64px;font-size:.78rem;color:rgba(222,228,255,.55)}
   <section class="services">
     <div class="svc">
       <div class="slot"><img src="assets/setup-cover.jpg" data-fb="https://valter-server.carrd.co/assets/images/image02.jpg" alt=""></div>
-      <div><h3>Server set-up</h3><p>Roles, decorations, channels, bots, you know the drill.</p></div>
-      <a class="btn" href="#setup">Learn more <span aria-hidden="true">→</span></a>
+      <div><h3 data-i18n="svc1_h">Server set-up</h3><p data-i18n="svc1_p">Roles, decorations, channels, bots, you know the drill.</p></div>
+      <a class="btn" data-i18n="learn" href="#setup">Learn more <span aria-hidden="true">→</span></a>
     </div>
     <div class="svc">
       <div class="slot"><img src="assets/bots-cover.jpg" data-fb="https://valter-server.carrd.co/assets/images/image05.jpg" alt=""></div>
-      <div><h3>Bot creation &amp; Hosting</h3><p>Custom bots, made for your needs. Integration and utility.</p></div>
-      <a class="btn" href="#bots">Learn more <span aria-hidden="true">→</span></a>
+      <div><h3 data-i18n="svc2_h">Bot creation &amp; Hosting</h3><p data-i18n="svc2_p">Custom bots, made for your needs. Integration and utility.</p></div>
+      <a class="btn" data-i18n="learn" href="#bots">Learn more <span aria-hidden="true">→</span></a>
     </div>
     <div class="svc">
       <div class="slot"><img src="assets/managing-cover.jpg" data-fb="https://valter-server.carrd.co/assets/images/image06.jpg" alt=""></div>
-      <div><h3>Managing, Training and Analyzing</h3><p>Community Managing, Staff Training and evaluation. Data analytics to keep your server working.</p></div>
-      <a class="btn" href="#managing">Learn more <span aria-hidden="true">→</span></a>
+      <div><h3 data-i18n="svc3_h">Managing, Training and Analyzing</h3><p data-i18n="svc3_p">Community Managing, Staff Training and evaluation. Data analytics to keep your server working.</p></div>
+      <a class="btn" data-i18n="learn" href="#managing">Learn more <span aria-hidden="true">→</span></a>
     </div>
     <div class="more">
-      <h3>It does not end there:</h3>
-      <p>I am also able to make custom servers for dev teams, aiming for a better workflow and ambience, and I can do small scripting and building tasks on Roblox Studio, and regular scripts for any of your needs, mainly for Linux.</p>
-      <a class="btn" href="#more">Learn more <span aria-hidden="true">→</span></a>
+      <h3 data-i18n="more_h">It does not end there:</h3>
+      <p data-i18n="more_p">I am also able to make custom servers for dev teams, aiming for a better workflow and ambience, and I can do small scripting and building tasks on Roblox Studio, and regular scripts for any of your needs, mainly for Linux.</p>
+      <a class="btn" data-i18n="learn" href="#more">Learn more <span aria-hidden="true">→</span></a>
     </div>
   </section>
-  <p class="price">For pricing, offers and combos, DM on Discord or send me an email.</p>
+  <p class="price" data-i18n="price">For pricing, offers and combos, DM on Discord or send me an email.</p>
 </div>
 
 <section class="detail" id="setup">
   <div class="wrap">
-    <a class="back" href="#home">← Back to top</a>
-    <h2>Server set-up</h2>
-    <p class="lead">The cool part. I offer various decoration styles: custom dividers, embeds, and more. I set rules, add bots, adjust roles, create channels, set onboarding, whatever you want. Although it may seem skippable, I strongly suggest not cutting down on this aspect. A great, related, readable and cool decoration for your channels, roles, embeds and images is what defines if members engage or ignore. Eccentric or simple; it is your choice.</p>
+    <a class="back" data-i18n="back" href="#home">← Back to top</a>
+    <h2 data-i18n="svc1_h">Server set-up</h2>
+    <p class="lead" data-i18n="setup_lead">The cool part. I offer various decoration styles: custom dividers, embeds, and more. I set rules, add bots, adjust roles, create channels, set onboarding, whatever you want. Although it may seem skippable, I strongly suggest not cutting down on this aspect. A great, related, readable and cool decoration for your channels, roles, embeds and images is what defines if members engage or ignore. Eccentric or simple; it is your choice.</p>
     <ul class="inc">
-      <li><b>Roles and permissions</b><span>Clear hierarchy, staff roles, member roles and the permission check. Cool &amp; Safe at the same time.</span></li>
-      <li><b>Channels and categories</b><span>A structure that makes sense to new members and scales with the community, and of course, looks-first.</span></li>
-      <li><b>Decoration</b><span>Custom dividers, embeds, icons and images to match the style requested.</span></li>
-      <li><b>Rules and onboarding</b><span>Welcome flow, rules and self-assign roles so people know where to go.</span></li>
-      <li><b>Bots and integration</b><span>The bots your community needs, connected to your game when possible.</span></li>
+      <li><b data-i18n="s1_b">Roles and permissions</b><span data-i18n="s1_s">Clear hierarchy, staff roles, member roles and the permission check. Cool &amp; Safe at the same time.</span></li>
+      <li><b data-i18n="s2_b">Channels and categories</b><span data-i18n="s2_s">A structure that makes sense to new members and scales with the community, and of course, looks-first.</span></li>
+      <li><b data-i18n="s3_b">Decoration</b><span data-i18n="s3_s">Custom dividers, embeds, icons and images to match the style requested.</span></li>
+      <li><b data-i18n="s4_b">Rules and onboarding</b><span data-i18n="s4_s">Welcome flow, rules and self-assign roles so people know where to go.</span></li>
+      <li><b data-i18n="s5_b">Bots and integration</b><span data-i18n="s5_s">The bots your community needs, connected to your game when possible.</span></li>
     </ul>
 
-    <h3>Before and after</h3>
+    <h3 data-i18n="ba_h">Before and after</h3>
     <div class="g2">
-      <figure class="shot"><div class="slot"><img src="assets/before.jpg" alt="Server before"></div><figcaption>Before</figcaption></figure>
-      <figure class="shot"><div class="slot"><img src="assets/after.jpg" alt="Server after"></div><figcaption>After</figcaption></figure>
+      <figure class="shot"><div class="slot"><img src="assets/before.jpg" alt="Server before" data-alt-es="Server antes"></div><figcaption data-i18n="before">Before</figcaption></figure>
+      <figure class="shot"><div class="slot"><img src="assets/after.jpg" alt="Server after" data-alt-es="Server después"></div><figcaption data-i18n="after">After</figcaption></figure>
     </div>
 
-    <h3>Roles</h3>
+    <h3 data-i18n="roles_h">Roles</h3>
     <div class="split">
-      <p class="mute">Roles should be clear, informative, and cool. Most users want roles to show off, but apart from that, they are a key part of managing users. Whatever kind of roles you want, I'll make them.</p>
-      <figure class="shot"><div class="slot"><img src="assets/roles.jpg" alt="Role list example"></div></figure>
+      <p class="mute" data-i18n="roles_p">Roles should be clear, informative, and cool. Most users want roles to show off, but apart from that, they are a key part of managing users. Whatever kind of roles you want, I'll make them.</p>
+      <figure class="shot"><div class="slot"><img src="assets/roles.jpg" alt="Role list example" data-alt-es="Ejemplo de lista de roles"></div></figure>
     </div>
 
-    <h3>More examples</h3>
+    <h3 data-i18n="ex_more">More examples</h3>
     <div class="g3">
-      <figure class="shot"><div class="slot"><img src="assets/setup-1.jpg" alt=""></div><figcaption>Welcome channel</figcaption></figure>
-      <figure class="shot"><div class="slot"><img src="assets/setup-2.jpg" alt=""></div><figcaption>Rules embed</figcaption></figure>
-      <figure class="shot"><div class="slot"><img src="assets/setup-3.jpg" alt=""></div><figcaption>Onboarding</figcaption></figure>
+      <figure class="shot"><div class="slot"><img src="assets/setup-1.jpg" alt=""></div><figcaption data-i18n="cap_welcome">Welcome channel</figcaption></figure>
+      <figure class="shot"><div class="slot"><img src="assets/setup-2.jpg" alt=""></div><figcaption data-i18n="cap_rules">Rules embed</figcaption></figure>
+      <figure class="shot"><div class="slot"><img src="assets/setup-3.jpg" alt=""></div><figcaption data-i18n="cap_onb">Onboarding</figcaption></figure>
     </div>
-    <div class="cta"><a class="btn" href="#contact">Ask for a set-up <span aria-hidden="true">→</span></a></div>
+    <div class="cta"><a class="btn" data-i18n="cta_setup" href="#contact">Ask for a set-up <span aria-hidden="true">→</span></a></div>
   </div>
 </section>
 
 <section class="detail" id="bots">
   <div class="wrap">
-    <a class="back" href="#home">← Back to top</a>
-    <h2>Bot creation &amp; Hosting</h2>
-    <p class="lead">Hand-made bots for your custom needs, with integration and utility in mind. I build them, I host them, and I adjust them as your community grows. Your idea becomes true. I use discord.py for general purpose bots and BDFD for simple custom apps.</p>
+    <a class="back" data-i18n="back" href="#home">← Back to top</a>
+    <h2 data-i18n="svc2_h">Bot creation &amp; Hosting</h2>
+    <p class="lead" data-i18n="bots_lead">Hand-made bots for your custom needs, with integration and utility in mind. I build them, I host them, and I adjust them as your community grows. Your idea becomes true. I use discord.py for general purpose bots and BDFD for simple custom apps.</p>
     <ul class="inc">
-      <li><b>Roblox integration</b><span>Custom integration with ROBLOX API, such as groups, games, and more..</span></li>
-      <li><b>Webhooks</b><span>In-game events, updates and logs delivered to the channels you choose.</span></li>
-      <li><b>Community tools</b><span>Moderation, tickets, events and custom commands for your members.</span></li>
-      <li><b>Team apps</b><span>Task tracking, automation and update feeds for developer teams.</span></li>
-      <li><b>Hosting</b><span>Your bot stays online and maintained. Note: ALWAYS ask me for hosting. It might have a monthly/weekly fee; depends on the complexity of the bot.</span></li>
+      <li><b data-i18n="b1_b">Roblox integration</b><span data-i18n="b1_s">Custom integration with ROBLOX API, such as groups, games, and more..</span></li>
+      <li><b data-i18n="b2_b">Webhooks</b><span data-i18n="b2_s">In-game events, updates and logs delivered to the channels you choose.</span></li>
+      <li><b data-i18n="b3_b">Community tools</b><span data-i18n="b3_s">Moderation, tickets, events and custom commands for your members.</span></li>
+      <li><b data-i18n="b4_b">Team apps</b><span data-i18n="b4_s">Task tracking, automation and update feeds for developer teams.</span></li>
+      <li><b data-i18n="b5_b">Hosting</b><span data-i18n="b5_s">Your bot stays online and maintained. Note: ALWAYS ask me for hosting. It might have a monthly/weekly fee; depends on the complexity of the bot.</span></li>
     </ul>
 
-    <h3>Bot showcase</h3>
+    <h3 data-i18n="bot_show">Bot showcase</h3>
     <div class="g3">
       <figure class="shot"><div class="slot"><img src="assets/bot_1.png" alt=""></div><figcaption></figcaption></figure>
       <figure class="shot"><div class="slot"><img src="assets/bot_2.png" alt=""></div><figcaption></figcaption></figure>
       <figure class="shot"><div class="slot"><img src="assets/bot_3.png" alt=""></div><figcaption></figcaption></figure>
     </div>
-    <figure class="shot" style="margin-top:20px"><div class="slot vid"><video src="assets/bot_demo.mp4" controls preload="metadata" playsinline></video></div><figcaption>Sorry for the media being in Spanish... I mean, it works at the end of the day.</figcaption></figure>
-    <div class="cta"><a class="btn" href="#contact">Ask for a bot <span aria-hidden="true">→</span></a></div>
+    <figure class="shot" style="margin-top:20px"><div class="slot vid"><video src="assets/bot_demo.mp4" controls preload="metadata" playsinline></video></div><figcaption data-i18n="bot_cap">Sorry for the media being in Spanish... I mean, it works at the end of the day.</figcaption></figure>
+    <div class="cta"><a class="btn" data-i18n="cta_bot" href="#contact">Ask for a bot <span aria-hidden="true">→</span></a></div>
   </div>
 </section>
 
 <section class="detail" id="managing">
   <div class="wrap">
-    <a class="back" href="#home">← Back to top</a>
-    <h2>Managing, Training and Analyzing</h2>
-    <p class="lead">A good server is not done after the set-up. I manage the community, train and evaluate your staff, and read the data so you know what is working. Creating events, engaging community, managing applications, etc.</p>
+    <a class="back" data-i18n="back" href="#home">← Back to top</a>
+    <h2 data-i18n="svc3_h">Managing, Training and Analyzing</h2>
+    <p class="lead" data-i18n="mg_lead">A good server is not done after the set-up. I manage the community, train and evaluate your staff, and read the data so you know what is working. Creating events, engaging community, managing applications, etc.</p>
     <ul class="inc">
-      <li><b>Community managing</b><span>Daily activity, events, announcements and keeping members engaged.</span></li>
-      <li><b>Staff training</b><span>Guides, rules for moderators and practice cases for your team.</span></li>
-      <li><b>Evaluation</b><span>Feedback and follow-up so staff keep improving.</span></li>
-      <li><b>Data analytics</b><span>Growth, activity and retention reports, so you know what comes next..</span></li>
+      <li><b data-i18n="m1_b">Community managing</b><span data-i18n="m1_s">Daily activity, events, announcements and keeping members engaged.</span></li>
+      <li><b data-i18n="m2_b">Staff training</b><span data-i18n="m2_s">Guides, rules for moderators and practice cases for your team.</span></li>
+      <li><b data-i18n="m3_b">Evaluation</b><span data-i18n="m3_s">Feedback and follow-up so staff keep improving.</span></li>
+      <li><b data-i18n="m4_b">Data analytics</b><span data-i18n="m4_s">Growth, activity and retention reports, so you know what comes next..</span></li>
     </ul>
 
-    <h3>Examples</h3>
+    <h3 data-i18n="ex">Examples</h3>
     <div class="g3">
-      <figure class="shot"><div class="slot"><img src="assets/managing-1.jpg" alt=""></div><figcaption>Example of event or announcement</figcaption></figure>
-      <figure class="shot"><div class="slot"><img src="assets/managing-2.jpg" alt=""></div><figcaption>Example of staff guide</figcaption></figure>
-      <figure class="shot"><div class="slot"><img src="assets/managing-3.jpg" alt=""></div><figcaption>Example of discord analytics report</figcaption></figure>
+      <figure class="shot"><div class="slot"><img src="assets/managing-1.jpg" alt=""></div><figcaption data-i18n="mg_c1">Example of event or announcement</figcaption></figure>
+      <figure class="shot"><div class="slot"><img src="assets/managing-2.jpg" alt=""></div><figcaption data-i18n="mg_c2">Example of staff guide</figcaption></figure>
+      <figure class="shot"><div class="slot"><img src="assets/managing-3.jpg" alt=""></div><figcaption data-i18n="mg_c3">Example of discord analytics report</figcaption></figure>
     </div>
-    <div class="cta"><a class="btn" href="#contact">Ask for management <span aria-hidden="true">→</span></a></div>
+    <div class="cta"><a class="btn" data-i18n="cta_mg" href="#contact">Ask for management <span aria-hidden="true">→</span></a></div>
   </div>
 </section>
 
 <section class="detail" id="more">
   <div class="wrap">
-    <a class="back" href="#home">← Back to top</a>
-    <h2>It does not end there</h2>
-    <p class="lead">I am also able to make custom servers for dev teams, aiming for a better workflow and ambience, and I can do small scripting and building tasks on Roblox Studio, and regular scripts for any of your needs, mainly for Linux.</p>
+    <a class="back" data-i18n="back" href="#home">← Back to top</a>
+    <h2 data-i18n="more_t">It does not end there</h2>
+    <p class="lead" data-i18n="more_p">I am also able to make custom servers for dev teams, aiming for a better workflow and ambience, and I can do small scripting and building tasks on Roblox Studio, and regular scripts for any of your needs, mainly for Linux.</p>
     <ul class="inc">
-      <li><b>Servers for dev teams</b><span>Reach further: own bots, own tools, enhanced workflow..</span></li>
-      <li><b>Roblox Studio</b><span>Small scripting and building tasks, nothing too serious.</span></li>
-      <li><b>Linux scripts</b><span>Regular scripts for any need, mainly for Linux. Bash &amp; Python.</span></li>
+      <li><b data-i18n="o1_b">Servers for dev teams</b><span data-i18n="o1_s">Reach further: own bots, own tools, enhanced workflow..</span></li>
+      <li><b data-i18n="o2_b">Roblox Studio</b><span data-i18n="o2_s">Small scripting and building tasks, nothing too serious.</span></li>
+      <li><b data-i18n="o3_b">Linux scripts</b><span data-i18n="o3_s">Regular scripts for any need, mainly for Linux. Bash &amp; Python.</span></li>
     </ul>
 
-    <h3>Examples</h3>
+    <h3 data-i18n="ex">Examples</h3>
     <div class="g2">
-      <figure class="shot"><div class="slot"><img src="assets/more-1.jpg" alt=""></div><figcaption>Simple runway built brick by brick.</figcaption></figure>
-      <figure class="shot"><div class="slot"><video src="assets/more-2.mp4" controls preload="metadata" playsinline></video></div><figcaption>Simple Pathfinder System</figcaption></figure>
+      <figure class="shot"><div class="slot"><img src="assets/more-1.jpg" alt=""></div><figcaption data-i18n="o_c1">Simple runway built brick by brick.</figcaption></figure>
+      <figure class="shot"><div class="slot"><video src="assets/more-2.mp4" controls preload="metadata" playsinline></video></div><figcaption data-i18n="o_c2">Simple Pathfinder System</figcaption></figure>
     </div>
-    <div class="cta"><a class="btn" href="#contact">Tell me what you need <span aria-hidden="true">→</span></a></div>
+    <div class="cta"><a class="btn" data-i18n="cta_more" href="#contact">Tell me what you need <span aria-hidden="true">→</span></a></div>
   </div>
 </section>
 
 <section class="detail contact" id="contact">
   <div class="wrap">
-    <h2>Let's talk about your game</h2>
-    <p class="lead">For pricing, offers and combos, DM on Discord or send me an email. This is how a project usually goes:</p>
+    <h2 data-i18n="ct_h">Let's talk about your game</h2>
+    <p class="lead" data-i18n="ct_lead">For pricing, offers and combos, DM on Discord or send me an email. This is how a project usually goes:</p>
     <ol class="steps">
-      <li><b>Talk</b>You tell me about your game and community.</li>
-      <li><b>Plan</b>I propose a structure, style and bots.</li>
-      <li><b>Build</b>I set everything up and you review it.</li>
-      <li><b>Hand-off</b>You get the server, guides and support.</li>
+      <li><b data-i18n="st1_b">Talk</b><span data-i18n="st1_s">You tell me about your game and community.</span></li>
+      <li><b data-i18n="st2_b">Plan</b><span data-i18n="st2_s">I propose a structure, style and bots.</span></li>
+      <li><b data-i18n="st3_b">Build</b><span data-i18n="st3_s">I set everything up and you review it.</span></li>
+      <li><b data-i18n="st4_b">Hand-off</b><span data-i18n="st4_s">You get the server, guides and support.</span></li>
     </ol>
 
     <div class="promo">
-      <h3>First 3 users to send me "PORTFOLIO PROMO" to my DMs get a medium server for free</h3>
-      <p>I lost my previous portfolio, so the first three owners who ask for a medium server get it at no cost.</p>
+      <h3 data-i18n="promo_h">First 3 users to send me "PORTFOLIO PROMO" to my DMs get a medium server for free</h3>
+      <p data-i18n="promo_p">I lost my previous portfolio, so the first three owners who ask for a medium server get it at no cost.</p>
     </div>
     <div class="cta">
-      <a class="btn" data-link="email" href="#contact">Send an email</a>
-      <a class="btn" data-link="discord" href="#contact">DM on Discord</a>
+      <a class="btn" data-link="email" data-i18n="send_email" href="#contact">Send an email</a>
+      <a class="btn" data-link="discord" data-i18n="dm_discord" href="#contact">DM on Discord</a>
     </div>
   </div>
 </section>
@@ -387,6 +390,76 @@ footer{padding:0 0 64px;font-size:.78rem;color:rgba(222,228,255,.55)}
 <a class="totop" id="totop" href="#home" aria-label="Back to top">↑</a>
 
 <script>
+/* ===== Language (EN / ES) =====
+   English text lives in the HTML itself. Spanish lives here, keyed by data-i18n.
+   To change a Spanish text, edit it below. */
+var ES={
+  nav_email:"Correo", nav_contact:"Contacto",
+  status:"Abierto a nuevos proyectos",
+  h1:"Más que un server",
+  say1:"Construyo", say2:"para desarrolladores de Roblox",
+  txt:"Olvídate de los viejos servers de Discord donde entras, mandas mensajes y te vas. Ofrezco <strong>integración, engagement</strong> y <strong>personalización</strong> con tu juego o tu grupo de Roblox.<br>Propongo un lugar para que tu comunidad participe, esté al tanto de tu juego y use funciones del juego o webhooks para seguir jugando sin tener que estar en Roblox.<br>Si tienes un equipo de desarrollo, puedo crear apps de Discord para seguir tareas, automatizar procesos, mantener a todos al día y más. NOTA: Todo lo que se sube a este portfolio es un ejemplo de cómo se verá algo. Como dije, mi servicio es extremadamente personalizable. Ironvale no es real :P",
+  intro_h:"Decoración. Gestión. Capacitación. Creación. Y más.",
+  intro_p:"No me limito a entrar a tu server, poner unos emojis, revisar los permisos e irme, dejándote sin idea de qué hacer después, cómo crecer o cómo integrar.<br>Ofrezco personalización a otro nivel: bots hechos a mano para tus necesidades, un enfoque de comunidad a medida, eventos personalizados, lo que quieras, hecho justo para ti y tu comunidad.",
+  svc1_h:"Configuración de server", svc1_p:"Roles, decoración, canales, bots, ya sabes cómo va.",
+  svc2_h:"Creación de bots y hosting", svc2_p:"Bots a medida, hechos para tus necesidades. Integración y utilidad.",
+  svc3_h:"Gestión, capacitación y análisis", svc3_p:"Gestión de comunidad, capacitación y evaluación de staff. Análisis de datos para que tu server siga funcionando.",
+  learn:"Ver más <span aria-hidden=\"true\">→</span>",
+  more_h:"Y no termina ahí:",
+  more_p:"También puedo hacer servers a medida para equipos de desarrollo, buscando un mejor flujo de trabajo y ambiente, y puedo hacer tareas pequeñas de scripting y building en Roblox Studio, y scripts normales para lo que necesites, principalmente para Linux.",
+  price:"Para precios, ofertas y combos, escríbeme por DM en Discord o mándame un email.",
+  back:"← Volver arriba",
+  setup_lead:"La parte copada. Ofrezco varios estilos de decoración: divisores personalizados, embeds y más. Pongo reglas, agrego bots, ajusto roles, creo canales, configuro el onboarding, lo que quieras. Aunque parezca algo salteable, te recomiendo fuertemente no recortar en este aspecto. Una decoración genial, coherente y legible para tus canales, roles, embeds e imágenes es lo que define si los miembros participan o ignoran. Extravagante o simple; tú eliges.",
+  s1_b:"Roles y permisos", s1_s:"Jerarquía clara, roles de staff, roles de miembros y revisión de permisos. Copado y seguro al mismo tiempo.",
+  s2_b:"Canales y categorías", s2_s:"Una estructura que tiene sentido para los nuevos miembros y escala con la comunidad, y por supuesto, con la estética primero.",
+  s3_b:"Decoración", s3_s:"Divisores, embeds, íconos e imágenes personalizados para igualar el estilo pedido.",
+  s4_b:"Reglas y onboarding", s4_s:"Flujo de bienvenida, reglas y roles autoasignables para que todos sepan adónde ir.",
+  s5_b:"Bots e integración", s5_s:"Los bots que tu comunidad necesita, conectados a tu juego cuando es posible.",
+  ba_h:"Antes y después", before:"Antes", after:"Después",
+  roles_h:"Roles",
+  roles_p:"Los roles deben ser claros, informativos y copados. La mayoría de los usuarios quiere roles para lucirse, pero además son una parte clave para gestionar usuarios. Cualquier tipo de rol que quieras, lo hago.",
+  ex_more:"Más ejemplos", ex:"Ejemplos",
+  cap_welcome:"Canal de bienvenida", cap_rules:"Embed de reglas", cap_onb:"Onboarding",
+  cta_setup:"Pedir una configuración <span aria-hidden=\"true\">→</span>",
+  bots_lead:"Bots hechos a mano para tus necesidades, pensados para la integración y la utilidad. Los construyo, los hosteo y los ajusto a medida que tu comunidad crece. Tu idea se hace realidad. Uso discord.py para bots de propósito general y BDFD para apps personalizadas simples.",
+  b1_b:"Integración con Roblox", b1_s:"Integración a medida con la API de ROBLOX, como grupos, juegos y más..",
+  b2_b:"Webhooks", b2_s:"Eventos del juego, actualizaciones y logs enviados a los canales que elijas.",
+  b3_b:"Herramientas de comunidad", b3_s:"Moderación, tickets, eventos y comandos personalizados para tus miembros.",
+  b4_b:"Apps para equipos", b4_s:"Seguimiento de tareas, automatización y feeds de actualizaciones para equipos de desarrollo.",
+  b5_b:"Hosting", b5_s:"Tu bot se mantiene online y con mantenimiento. Nota: SIEMPRE pregúntame por el hosting. Puede tener una tarifa mensual/semanal; depende de la complejidad del bot.",
+  bot_show:"Muestra de bots",
+  bot_cap:"Perdón por los medios en español... Bueno, al fin y al cabo funciona.",
+  cta_bot:"Pedir un bot <span aria-hidden=\"true\">→</span>",
+  mg_lead:"Un buen server no está terminado después de la configuración. Gestiono la comunidad, capacito y evalúo a tu staff, y leo los datos para que sepas qué funciona. Creo eventos, hago crecer la comunidad, gestiono postulaciones, etc.",
+  m1_b:"Gestión de comunidad", m1_s:"Actividad diaria, eventos, anuncios y mantener a los miembros enganchados.",
+  m2_b:"Capacitación de staff", m2_s:"Guías, reglas para moderadores y casos de práctica para tu equipo.",
+  m3_b:"Evaluación", m3_s:"Feedback y seguimiento para que el staff siga mejorando.",
+  m4_b:"Análisis de datos", m4_s:"Reportes de crecimiento, actividad y retención, para que sepas qué viene después..",
+  mg_c1:"Ejemplo de evento o anuncio", mg_c2:"Ejemplo de guía de staff", mg_c3:"Ejemplo de reporte de analíticas de Discord",
+  cta_mg:"Pedir gestión <span aria-hidden=\"true\">→</span>",
+  more_t:"Y no termina ahí",
+  o1_b:"Servers para equipos de desarrollo", o1_s:"Llegar más lejos: bots propios, herramientas propias, flujo de trabajo mejorado..",
+  o2_b:"Roblox Studio", o2_s:"Tareas pequeñas de scripting y building, nada demasiado serio.",
+  o3_b:"Scripts para Linux", o3_s:"Scripts normales para cualquier necesidad, principalmente para Linux. Bash y Python.",
+  o_c1:"Pista de aterrizaje simple construida ladrillo por ladrillo.", o_c2:"Sistema simple de Pathfinder",
+  cta_more:"Cuéntame qué necesitas <span aria-hidden=\"true\">→</span>",
+  ct_h:"Hablemos de tu juego",
+  ct_lead:"Para precios, ofertas y combos, escríbeme por DM en Discord o mándame un email. Así suele ir un proyecto:",
+  st1_b:"Hablamos", st1_s:"Me cuentas sobre tu juego y tu comunidad.",
+  st2_b:"Planificamos", st2_s:"Te propongo una estructura, un estilo y bots.",
+  st3_b:"Construyo", st3_s:"Armo todo y tú lo revisas.",
+  st4_b:"Entrega", st4_s:"Recibes el server, guías y soporte.",
+  promo_h:"Los primeros 3 usuarios que me envíen \"PORTFOLIO PROMO\" por DM se llevan un server mediano gratis",
+  promo_p:"Perdí mi portfolio anterior, así que los primeros tres dueños que pidan un server mediano lo reciben sin costo.",
+  send_email:"Enviar un email", dm_discord:"Escríbeme por Discord"
+};
+var T={
+  en:{title:"Valter Portfolio | Discord",desc:"Discord servers, custom bots and community management for Roblox games.",btn:"ES",btnLabel:"Cambiar a español",top:"Back to top",viewer:"Image viewer",
+      ticker:["Decoration","Management","Training","Creation","Integration","Engagement","Customization"]},
+  es:{title:"Portfolio de Valter | Discord",desc:"Servers de Discord, bots a medida y gestión de comunidades para juegos de Roblox.",btn:"EN",btnLabel:"Switch to English",top:"Volver arriba",viewer:"Visor de imágenes",
+      ticker:["Decoración","Gestión","Capacitación","Creación","Integración","Engagement","Personalización"]}
+};
+
 (function(){
   var calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
 
@@ -417,6 +490,48 @@ footer{padding:0 0 64px;font-size:.78rem;color:rgba(222,228,255,.55)}
       if(m.complete&&m.naturalWidth===0)fail();
     }
   });
+
+  /* ---- language switching ---- */
+  var lang="en",rot=document.querySelector(".rot"),rotI=0,rotW=[];
+  var tk=document.querySelector(".ticker div");
+  var i18n=[].slice.call(document.querySelectorAll("[data-i18n]"));
+  i18n.forEach(function(el){el.dataset.en=el.innerHTML;});
+  var alts=[].slice.call(document.querySelectorAll("[data-alt-es]"));
+  alts.forEach(function(el){el.dataset.altEn=el.getAttribute("alt");});
+  var metaDesc=document.querySelector('meta[name="description"]');
+  var ogTitle=document.querySelector('meta[property="og:title"]');
+  var ogDesc=document.querySelector('meta[property="og:description"]');
+  var langBtn=document.getElementById("lang");
+
+  function renderTicker(){
+    var h=T[lang].ticker.map(function(w){return w+"<em>✦</em>";}).join("");
+    tk.innerHTML=h+h;
+  }
+  function setLang(l,save){
+    lang=l;
+    document.documentElement.lang=l;
+    i18n.forEach(function(el){
+      var v=l==="es"?ES[el.dataset.i18n]:el.dataset.en;
+      if(v!==undefined)el.innerHTML=v;
+    });
+    alts.forEach(function(el){el.setAttribute("alt",l==="es"?el.dataset.altEs:el.dataset.altEn);});
+    document.title=T[l].title;
+    metaDesc.setAttribute("content",T[l].desc);
+    ogTitle.setAttribute("content",T[l].title);
+    ogDesc.setAttribute("content",T[l].desc);
+    document.querySelector("footer .wrap").textContent=T[l].title;
+    document.getElementById("totop").setAttribute("aria-label",T[l].top);
+    lb.setAttribute("aria-label",T[l].viewer);
+    langBtn.textContent=T[l].btn;
+    langBtn.setAttribute("aria-label",T[l].btnLabel);
+    if(rot){
+      rotW=(l==="es"?rot.dataset.wordsEs:rot.dataset.words).split(",");
+      rotI=rotI%rotW.length;
+      rot.textContent=rotW[rotI].trim();
+    }
+    renderTicker();
+    if(save){try{localStorage.setItem("lang",l);}catch(e){}}
+  }
 
   var zoomImgs=[].slice.call(document.querySelectorAll(".detail .slot img"));
   var lb=document.createElement("div");
@@ -462,17 +577,19 @@ footer{padding:0 0 64px;font-size:.78rem;color:rgba(222,228,255,.55)}
     else if(e.key==="ArrowRight")show(cur+1);
   });
 
-  var tk=document.querySelector(".ticker div");
-  if(tk)tk.innerHTML+=tk.innerHTML;
-
-  var rot=document.querySelector(".rot");
   if(rot&&!calm){
-    var w=rot.dataset.words.split(","),i=0;
     setInterval(function(){
       rot.classList.add("out");
-      setTimeout(function(){i=(i+1)%w.length;rot.textContent=w[i].trim();rot.classList.remove("out");},260);
+      setTimeout(function(){rotI=(rotI+1)%rotW.length;rot.textContent=rotW[rotI].trim();rot.classList.remove("out");},260);
     },2400);
   }
+
+  /* start language: saved choice, else browser language */
+  var start="en";
+  try{start=localStorage.getItem("lang")||"";}catch(e){}
+  if(start!=="es"&&start!=="en"){start=/^es/i.test(navigator.language||"")?"es":"en";}
+  setLang(start,false);
+  langBtn.addEventListener("click",function(){setLang(lang==="en"?"es":"en",true);});
 
   if(!calm&&"IntersectionObserver" in window){
     document.documentElement.classList.add("js");
